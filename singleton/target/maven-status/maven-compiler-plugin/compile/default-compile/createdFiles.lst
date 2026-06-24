@@ -1,0 +1,6 @@
+com\ejemplo\SingletonApplication.class
+com\ejemplo\service\EstadisticasService.class
+com\ejemplo\controller\AprendizController.class
+com\ejemplo\controller\InstructorController.class
+com\ejemplo\controller\ProgramaController.class
+com\ejemplo\controller\EstadisticasController.class
